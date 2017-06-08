@@ -2,7 +2,7 @@ For start mapping, you need to get a new Basemaps API key through the user [Dash
 
 If you are new, you can follow the [Dashboard Walkthrough](https://github.com/sentinelmap/sentinelmap-services/wiki/Dashboard-Walkthrough)
 
-### Leaflet
+### Leaflet quick-start example
 
 For running an interactive web map using [Leaflet](http://leafletjs.com/), you can start with this example file:
 
