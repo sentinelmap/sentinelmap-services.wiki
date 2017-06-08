@@ -1,5 +1,3 @@
-## Dashboard Walkthrough
-
 We will Explore [SentinelMap Services](https://devs.sentinelmap.eu/) interface. We will learn to register and obtain a key, so that we can use [SentinelMap](https://www.sentinelmap.eu)'s tiles as a base-map in our own pages.
 
 ## Registration
