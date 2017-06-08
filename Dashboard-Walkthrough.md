@@ -36,5 +36,5 @@ Now you can get the key and use it in an actual project. To do so, copy the key 
 
 ![Copy a key to the clipboard](https://raw.githubusercontent.com/sentinelmap/sentinelmap-services/master/wiki/img/dashboard_walkthrough/copy_key.png)
 
-Now you can set up your map.
+Now you can set up your map. You can follow our [1 minute start](https://github.com/sentinelmap/sentinelmap-services/wiki/Leaflet-QGIS-GDAL-1-minute-start) guide.
 
