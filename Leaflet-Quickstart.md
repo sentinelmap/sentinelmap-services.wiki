@@ -5,7 +5,7 @@
 In this tutorial we cover the basics of setting up a web map based on the basemap by SentinelMap.eu. We will use HTML and [leaflet](http://leafletjs.com/). 
 
 Leflet is a JavaScript library that visualizes the tiles provided by the SentinelMap tile server. 
-How does it work? The tiles themselves are 256px by 256px images in a .jpg format. Leaflet takes in the coordinates of the point you want to visualize (the map's *center*), and the *zoomlevel* required, finds the corresponding images in the tile server and puts them on the page in a seamless way. After displaying the map, leaflet allows you also to navigate it, retrieving the images at a different *zoom*, or a different position (*panning*)... well, the whole process is a tad more complicated than this, what with filling the view area, downloading tiles simultaneously to speed up the process, etc., etc....
+How does it work? The tiles themselves are 256px by 256px images in a .jpg format. Leaflet takes in the coordinates of the point you want to visualize (the map's *center*), and the *zoom-level* required, finds the corresponding images in the tile server and puts them on the page in a seamless way. After displaying the map, leaflet allows you also to navigate it, retrieving the images at a different *zoom*, or a different position (*panning*)... well, the whole process is a tad more complicated than this, what with filling the view area, downloading tiles simultaneously to speed up the process, etc., etc....
 
 Without further ado, let's dive in our first page!
 
@@ -112,7 +112,7 @@ var map = L.map('map', {
 });
 ```
 
-With this we create our map. We center it around the coordinates (48.92, 11.2), and set a zoom level of 5; we also set a min and max zoom (5 and 14) to match Sentinelmap.eu's own tile range (*remeber*: to-date the service does not yet cover the whole globe, only part of Europe). We then add the base-map layer we created, *Layer*. Notice how *'map'* refers to the `id` of the `<div>` we previously set on the page.
+With this we create our map. We center it around the coordinates (48.92, 11.2), and set a zoom level of 5; we also set a min and max zoom (5 and 14) to match SentinelMap.eu's own tile range (*remember*: to-date the service does not yet cover the whole globe, only part of Europe). We then add the base-map layer we created, *Layer*. Notice how *'map'* refers to the `id` of the `<div>` we previously set on the page.
 
 Our nice result:
 
